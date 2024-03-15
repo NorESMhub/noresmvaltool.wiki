@@ -1,0 +1,12 @@
+Welcome to the noresmvaltool wiki!
+
+This wiki will showcase some of the results obtained by running the noresmvaltool setup, focusing primarily on analysis relevant for NorESM model output.
+
+Available observational datasets
+--------------------------------
+
++-----------------------+------------------------+------+
+| Datasets              | Variables (MIP)        | Tier |
++=======================+========================+======+
+| Eppley-VGPM-MODIS     | intpp (Omon)           |    2 |
++-----------------------+------------------------+------+
