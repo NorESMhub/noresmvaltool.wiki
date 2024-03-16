@@ -6,7 +6,7 @@ Available observational datasets
 --------------------------------
 
 .. list-table:: Observational datasets
-   :width: 300 px
+   :width: 100%
    :widths: 25 60 15
    :header-rows: 1
 
