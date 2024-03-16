@@ -6,8 +6,8 @@ Available observational datasets
 --------------------------------
 
 .. list-table:: Observational datasets
-   : widths: 35 50 15
-   : header-rows: 1
+   :widths: 35 50 15
+   :header-rows: 1
 
    * - Datasets
      - Variables (MIP)
