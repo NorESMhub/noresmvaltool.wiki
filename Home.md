@@ -17,6 +17,12 @@ Available observational datasets
      - intpp (Omon)
      - 2
 
+| Datasets                    | Variables (MIP)                                                     | Tier |
+--|--|--
+| Eppley-VGPM-MODIS           | intpp (Omon)                                                        | 2    |
+| ESACCI-SEA-SURFACE-SALINITY | sos (Omon)                                                          | 2    |
+| OceanSODA-ETHZ              | areacello (Ofx), co3os, dissicos, fgco2, phos, spco2, talkos (Omon) | 2    |
+
 ```
     +-----------------------+------------------------+------+
     | Datasets              | Variables (MIP)        | Tier |
