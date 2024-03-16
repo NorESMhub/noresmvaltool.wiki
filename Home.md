@@ -5,6 +5,8 @@ This wiki will showcase some of the results obtained by running the noresmvaltoo
 Available observational datasets
 --------------------------------
 
+ESMValTool provides [support for observational datasets](https://docs.esmvaltool.org/en/latest/input.html#supported-datasets-for-which-a-cmorizer-script-is-available) for which a CMORizer script is available. Further details about the datasets is available from the [ESMValTool gitHub repository](https://github.com/ESMValGroup/ESMValTool/blob/main/esmvaltool/cmorizers/data/datasets.yml). A selection of these datasets are available on NIRD, under the directory `/nird/datalake/NS9560K/ESGF/obsdata/`.
+
 | Datasets                    | Variables (MIP)                                                     | Tier |
 --|--|--
 | Eppley-VGPM-MODIS           | intpp (Omon)                                                        | 2    |
