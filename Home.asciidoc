@@ -49,8 +49,8 @@ WOA13, WOA18                ; thetao, so (Omon), no3, o2, po4, si (Omon,Oyr)    
 | recipe_r                        | default    | OK      |   1.6 GB | 00:00:02 |
 | recipe_variable_groups          | default    | ERROR   |          |          | (5)
 | recipe_variable_groups          | NorESM1    | OK      |   2.7 GB | 00:00:29 |
-6+^| *ATMOSPHERE*
-6+^| _consecutive dry days_
+6+^| https://docs.esmvaltool.org/en/latest/recipes/index.html#atmosphere[*ATMOSPHERE*]
+6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_consecdrydays.html[_consecutive dry days_]
 | recipe_consecdrydays            | NorESM1/2  | OK      |   3.0 GB | 00:00:22 |
 6+^| _modes of variability_
 | recipe_modes_of_variability     | default    | OK      |   3.7 GB | 00:00:30 |
