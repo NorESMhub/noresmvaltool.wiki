@@ -65,7 +65,7 @@ WOA13, WOA18                ; thetao, so (Omon), no3, o2, po4, si (Omon,Oyr)    
 | recipe_ecs                      | default    | OK      |  35.9 GB | 00:18:40 |
 | recipe_tcr                      | default    | OK      |  21.7 GB | 00:05:01 |
 6+^| **LAND**
-| runoff, precipitation, evapotranspiration:
+6+^| runoff, precipitation, evapotranspiration:
 | recipe_runoff_et                | default    | OK      |   3.1 GB | 00:00:36 |
 6+^| **OCEAN**
 6+^| arctic ocean:
