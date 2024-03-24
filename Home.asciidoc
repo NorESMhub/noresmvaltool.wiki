@@ -32,8 +32,8 @@ WOA13, WOA18                ; thetao, so (Omon), no3, o2, po4, si (Omon,Oyr)    
 
 . Table of tested ESMValTool recipes
 [options="header"]
-|===================================================================================
-| recipe (.yml file)              | dataset    | status  | memory   | run time | notes
+|==========================================================================================
+| **recipe (.yml file)** | **dataset** | **status** | **memory** | **run time** | **notes**
 6+^| **examples**
 | recipe_check_obs                | default    | ERROR   |          |          | (1)
 | recipe_concatenate_exps         | default    | OK      |   2.8 GB | 00:00:20 |
@@ -99,4 +99,4 @@ WOA13, WOA18                ; thetao, so (Omon), no3, o2, po4, si (Omon,Oyr)    
 | recipe_seaice_drift             | default    | ERROR   |          |          | (7)
 | recipe_seaice_feedback          | default    | OK      |   4.1 GB | 00:18:37 |
 | recipe_seaice_feedback          | NorESM1-ME | OK      |   2.7 GB | 00:00:29 |
-|===================================================================================
+|==========================================================================================
