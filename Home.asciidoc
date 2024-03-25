@@ -29,7 +29,7 @@ ESMValTool provides https://docs.esmvaltool.org/en/latest/input.html#supported-d
 
 == ESMValTool 2.10.0 tested recieps
 
-ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/index.html[standard recipes], which are described in the documentation. 
+ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/index.html[standard recipes], which are described in the documentation. Output from standard recipes can be viewed in the https://esmvaltool.dkrz.de/shared/esmvaltool/stable_release/debug.html[debug page] that is provided with each new release of ESMValTool. Note that some recipes are marked as `failed`, usually due to missing updates or datasets having been removed. The listing below are recipes that have been tested on Nird, and in some cases modified for NorESM model output.
 
 
 . Table of tested ESMValTool recipes
