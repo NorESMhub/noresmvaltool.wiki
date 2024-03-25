@@ -2,7 +2,7 @@ Welcome to the noresmvaltool wiki!
 
 This wiki will showcase some of the results obtained by running the noresmvaltool setup, focusing primarily on analysis relevant for NorESM model output.
 
-== Available observational datasets
+=== Available observational datasets
 
 ESMValTool provides https://docs.esmvaltool.org/en/latest/input.html#supported-datasets-for-which-a-cmorizer-script-is-available[support for observational datasets] for which a CMORizer script is available. Further details about the datasets is available from the https://github.com/ESMValGroup/ESMValTool/blob/main/esmvaltool/cmorizers/data/datasets.yml[ESMValTool gitHub repository]. A selection of these datasets are available on NIRD, under the directory `/nird/datalake/NS9560K/ESGF/obsdata/`.
 
@@ -27,7 +27,7 @@ ESMValTool provides https://docs.esmvaltool.org/en/latest/input.html#supported-d
 |=======================================================================================================
 
 
-== ESMValTool 2.10.0 tested recieps
+=== ESMValTool 2.10.0 tested recieps
 
 ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/index.html[standard recipes], which are described in the documentation. Output from standard recipes can be viewed in the https://esmvaltool.dkrz.de/shared/esmvaltool/stable_release/debug.html[debug page] that is provided with each new release of ESMValTool. Note that some recipes are marked as `failed`, usually due to missing updates or datasets having been removed. The listing below are recipes that have been tested on Nird, and in some cases modified for NorESM model output.
 
