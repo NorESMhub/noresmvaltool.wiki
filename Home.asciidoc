@@ -36,7 +36,7 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 [options="header"]
 |==========================================================================================
 | *recipe (.yml file)*            | *dataset* | *status* | *memory* | *run time* | *notes*
-6+^| *examples*
+6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_examples.html[_example recipes_]
 | recipe_check_obs                | default    | ERROR   |          |          | (1)
 | recipe_concatenate_exps         | default    | OK      |   2.8 GB | 00:00:20 |
 | recipe_concatenate_exps         | NorESM1    | OK      |   1.7 GB | 00:00:06 |
