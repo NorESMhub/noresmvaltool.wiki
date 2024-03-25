@@ -102,10 +102,12 @@ WOA13, WOA18                ; thetao, so (Omon), no3, o2, po4, si (Omon,Oyr)    
 |==========================================================================================
 
 .NOTES on errors:
-. recipe_check_obs : Broken in ESMValTool 2.10.0
-. recipe_decadal :
-. recipe_julia :
-. recipe_preprocessor_derive_test :
-. recipe_variable_groups :
-. recipe_russell18jgr_NorESM1 : Missing data for Figure_9a, Figure_9b and Figure_9c
-. recipe_seaice_drift : Broken in ESMValTool 2.10.0
+....
+(1) recipe_check_obs                : Broken in ESMValTool 2.10.0
+(2) recipe_decadal                  :
+(3) recipe_julia                    :
+(4) recipe_preprocessor_derive_test :
+(5) recipe_variable_groups          :
+(6) recipe_russell18jgr_NorESM1     : Missing data for Figure_9a, Figure_9b and Figure_9c
+(7) recipe_seaice_drift             : Broken in ESMValTool 2.10.0
+....
