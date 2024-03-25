@@ -113,7 +113,7 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 ....
 (1) recipe_check_obs                : Broken in ESMValTool 2.10.0
 (2) recipe_decadal                  :
-(3) recipe_julia                    :
+(3) recipe_julia                    : Broken in ESMValTool 2.10.0
 (4) recipe_preprocessor_derive_test :
 (5) recipe_variable_groups          :
 (6) recipe_russell18jgr_NorESM2     : Missing data for Figure_4, Figure_5*, Figure_8 and Figure_9*
