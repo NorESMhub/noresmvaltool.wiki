@@ -97,7 +97,8 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 | recipe_sea_surface_salinity     | default    | OK      | 110.5 GB | 00:06:20 |
 6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_russell18jgr.html[_Southern Ocean Metrics_]
 | recipe_russell18jgr             | default    | OK      |  57.3 GB | 00:13:38 |
-| reciep_russell18jgr_NorESM1     | NorESM1    | PARTIAL |          |          | (6)
+| recipe_russell18jgr_NorESM1     | NorESM1    | OK      |  85.0 GB | 00:02:34 |
+| reciep_russell18jgr_NorESM2     | NorESM2    | PARTIAL |          |          | (6)
 6+^| *SEA ICE*
 6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_seaice.html[_sea ice_]
 | recipe_seaice                   | default    | OK      |  16.4 GB | 00:03:01 |
@@ -115,6 +116,6 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 (3) recipe_julia                    :
 (4) recipe_preprocessor_derive_test :
 (5) recipe_variable_groups          :
-(6) recipe_russell18jgr_NorESM1     : Missing data for Figure_9a, Figure_9b and Figure_9c
+(6) recipe_russell18jgr_NorESM1     : Missing data for Figure_4, Figure_5*, Figure_8 and Figure_9*
 (7) recipe_seaice_drift             : Broken in ESMValTool 2.10.0
 ....
