@@ -65,7 +65,7 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 | recipe_validation_CMIP6         | NorESM2    | OK      |          |   6.8 GB | 00:00:22 |
 7+^| *CLIMATE VARIABILITY*
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_cvdp.html[_Climate Variability Diagnostics Package (CVDP)_]
-| recipe_cvdp                     | default    | OK      | OK       |          |          |
+| recipe_cvdp                     | default    | OK      | OK       |   3.0 BG | 00:06:13 |
 7+^| *FUTURE PROJECTIONS*
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_ecs.html[_equilibrium climate sensitivity_]
 | recipe_ecs                      | default    | OK      |          |  35.9 GB | 00:18:40 |
