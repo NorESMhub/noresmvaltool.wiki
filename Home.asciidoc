@@ -98,6 +98,7 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 | recipe_ocean_bgc                | NorESM2-LM | OK      |          |  54.9 GB | 02:26:00 |
 | recipe_ocean_example            | default    | OK      | OK       |  24.5 GB | 00:02:22 |
 | recipe_ocean_ice_extent         | default    | OK      | OK       |   5.7 GB | 00:00:31 |
+| recipe_ocean_ice_extent         | NorESM1    |         | OK       |   4.8 GB | 00:00:23 |
 | recipe_ocean_multimap           | default    | OK      | OK       |   3.3 GB | 00:04:12 |
 | recipe_ocean_quadmap            | default    | OK      | OK       |   1.6 GB | 00:00:08 |
 | recipe_ocean_scalar_fields      | default    | OK      | OK       |   1.9 GB | 00:09:08 |
