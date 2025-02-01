@@ -106,7 +106,7 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 | reciep_russell18jgr_NorESM2     | NorESM2    | PARTIAL |          |          |          | (6)
 7+^| *SEA ICE*
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_seaice.html[_sea ice_]
-| recipe_seaice                   | default    | OK      |          |  16.4 GB | 00:03:01 |
+| recipe_seaice                   | default    | OK      | OK       |  16.4 GB | 00:03:01 |
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_seaice_drift.html[_seaice drift_]
 | recipe_seaice_drift             | default    | ERROR   |          |          |          | (7)
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_seaice_feedback.html[_seaice feedback_]
