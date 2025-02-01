@@ -83,7 +83,8 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 | recipe_arctic_ocean             | NorESM1    | OK      | OK       |  56.0 GB | 00:22:48 |
 | recipe_arctic_ocean             | NorESM2    | OK      | OK       |  62.7 GB | 00:10:35 |
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_combined_indices.html[_combined ocean indices_]
-| recipe_combined_indices         | default    | OK      |          |   3.6 GB | 00:03:43 |
+| recipe_combined_indices         | default    | OK      | ERROR    |   3.6 GB | 00:03:43 |
+| recipe_combined_indices         | NorESM     |         | ERROR    |          |          |
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_esacci_oc.html[_ocean chlorophyll_]
 | recipe_esacci_oc                | default    | OK      | OK       |   5.7 GB | 00:01:50 |
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_oceans.html[_ocean diagnostics_]
