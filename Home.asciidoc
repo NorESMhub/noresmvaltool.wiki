@@ -101,7 +101,7 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_sea_surface_salinity.html[_sea surface salinity evaluation_]
 | recipe_sea_surface_salinity     | default    | OK      | OK       | 110.5 GB | 00:06:20 |
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_russell18jgr.html[_Southern Ocean Metrics_]
-| recipe_russell18jgr             | default    | OK      |          |  57.3 GB | 00:13:38 |
+| recipe_russell18jgr             | default    | OK      | OK       |  57.3 GB | 00:13:38 |
 | recipe_russell18jgr_NorESM1     | NorESM1    | OK      |          |  85.0 GB | 00:02:34 |
 | reciep_russell18jgr_NorESM2     | NorESM2    | PARTIAL |          |          |          | (6)
 7+^| *SEA ICE*
