@@ -68,9 +68,9 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 | recipe_cvdp                     | default    | OK      | OK       |   3.0 BG | 00:06:13 |
 7+^| *FUTURE PROJECTIONS*
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_ecs.html[_equilibrium climate sensitivity_]
-| recipe_ecs                      | default    | OK      |          |  35.9 GB | 00:18:40 |
+| recipe_ecs                      | default    | OK      | OK       |  35.9 GB | 00:18:40 |
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_tcr.html[_transient climate response_]
-| recipe_tcr                      | default    | OK      |          |  21.7 GB | 00:05:01 |
+| recipe_tcr                      | default    | OK      | OK       |  21.7 GB | 00:05:01 |
 7+^| *LAND*
 | recipe_albedolandcover          | default    |         | ERROR    |          |          |
 | recipe_landcover                | default    |         | ERROR    |          |          |
