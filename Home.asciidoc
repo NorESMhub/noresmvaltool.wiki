@@ -39,7 +39,7 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_examples.html[_example recipes_]
 | recipe_check_obs                | default    | ERROR   |          |          |          | (1)
 | recipe_concatenate_exps         | default    | OK      | OK       |   2.8 GB | 00:00:20 |
-| recipe_concatenate_exps         | NorESM1    | OK      |          |   1.7 GB | 00:00:06 |
+| recipe_concatenate_exps         | NorESM1    | OK      | OK       |   1.7 GB | 00:00:06 |
 | recipe_correlation              | default    | OK      | OK       |   3.2 GB | 00:00:09 |
 | recipe_decadal                  | default    | ERROR   |          |          |          | (2)
 | recipe_extract_shape            | default    | OK      | OK       |   1.7 GB | 00:00:06 |
@@ -50,7 +50,7 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 | recipe_python                   | default    | OK      | OK       |   2.8 GB | 00:00:11 |
 | recipe_r                        | default    | OK      | OK       |   1.6 GB | 00:00:02 |
 | recipe_variable_groups          | default    | ERROR   | ERROR    |          |          | (5)
-| recipe_variable_groups          | NorESM1    | OK      |          |   2.7 GB | 00:00:29 |
+| recipe_variable_groups          | NorESM1    | OK      | OK       |   2.7 GB | 00:00:29 |
 7+^| *ATMOSPHERE*
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_consecdrydays.html[_consecutive dry days_]
 | recipe_consecdrydays            | NorESM1/2  | OK      | OK       |   3.0 GB | 00:00:22 |
