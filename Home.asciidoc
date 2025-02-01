@@ -79,13 +79,13 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_combined_indices.html[_combined ocean indices_]
 | recipe_combined_indices         | default    | OK      |          |   3.6 GB | 00:03:43 |
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_esacci_oc.html[_ocean chlorophyll_]
-| recipe_esacci_oc                | default    | OK      |          |   5.7 GB | 00:01:50 |
+| recipe_esacci_oc                | default    | OK      | OK       |   5.7 GB | 00:01:50 |
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_oceans.html[_ocean diagnostics_]
 | recipe_ocean_Landschuetzer2016  | default    | OK      |          |   6.5 GB | 00:00:14 |
 | recipe_ocean_Landschuetzer2016  | NorESM1-ME | OK      |          |   6.0 GB | 00:00:24 |
 | recipe_ocean_Landschuetzer2016  | NorESM2-MM | OK      |          |   5.9 GB | 00:00:31 |
 | recipe_ocean_amoc               | default    | OK      |          |   6.8 GB | 00:01:33 |
-| recipe_ocean_bgc                | default    | OK      |          |  17.8 GB | 00:00:51 |
+| recipe_ocean_bgc                | default    | OK      | OK       |  17.8 GB | 00:00:51 |
 | recipe_ocean_bgc                | NorESM1-ME | OK      |          |  55.8 GB | 00:11:42 |
 | recipe_ocean_bgc                | NorESM2-LM | OK      |          |  54.9 GB | 02:26:00 |
 | recipe_ocean_example            | default    | OK      |          |  24.5 GB | 00:02:22 |
