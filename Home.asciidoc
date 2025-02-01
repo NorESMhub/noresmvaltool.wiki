@@ -90,7 +90,7 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_oceans.html[_ocean diagnostics_]
 | recipe_ocean_Landschuetzer2016  | default    | OK      | OK       |   6.5 GB | 00:00:14 |
 | recipe_ocean_Landschuetzer2016  | NorESM1-ME | OK      | OK       |   6.0 GB | 00:00:24 |
-| recipe_ocean_Landschuetzer2016  | NorESM2-MM | OK      |          |   5.9 GB | 00:00:31 |
+| recipe_ocean_Landschuetzer2016  | NorESM2-MM | OK      | OK       |   5.9 GB | 00:00:31 |
 | recipe_ocean_amoc               | default    | OK      | OK       |   6.8 GB | 00:01:33 |
 | recipe_ocean_amoc               | NorESM     | OK      | OK       |   4.8 GB | 00:00:31 |
 | recipe_ocean_bgc                | default    | OK      | OK       |  17.8 GB | 00:00:51 |
