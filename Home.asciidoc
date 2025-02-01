@@ -73,7 +73,7 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 | recipe_runoff_et                | default    | OK      |          |   3.1 GB | 00:00:36 |
 7+^| *OCEAN*
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_arctic_ocean.html[_arctic ocean_]
-| recipe_arctic_ocean             | default    | OK      |          |  55.8 GB | 00:27:36 |
+| recipe_arctic_ocean             | default    | OK      | OK       |  55.8 GB | 00:27:36 |
 | recipe_arctic_ocean             | NorESM1    | OK      |          |  56.0 GB | 00:22:48 |
 | recipe_arctic_ocean             | NorESM2    | OK      |          |  62.7 GB | 00:10:35 |
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_combined_indices.html[_combined ocean indices_]
@@ -88,13 +88,13 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 | recipe_ocean_bgc                | default    | OK      | OK       |  17.8 GB | 00:00:51 |
 | recipe_ocean_bgc                | NorESM1-ME | OK      |          |  55.8 GB | 00:11:42 |
 | recipe_ocean_bgc                | NorESM2-LM | OK      |          |  54.9 GB | 02:26:00 |
-| recipe_ocean_example            | default    | OK      |          |  24.5 GB | 00:02:22 |
+| recipe_ocean_example            | default    | OK      | OK       |  24.5 GB | 00:02:22 |
 | recipe_ocean_ice_extent         | default    | OK      | OK       |   5.7 GB | 00:00:31 |
 | recipe_ocean_multimap           | default    | OK      | OK       |   3.3 GB | 00:04:12 |
 | recipe_ocean_quadmap            | default    | OK      | OK       |   1.6 GB | 00:00:08 |
-| recipe_ocean_scalar_fields      | default    | OK      |          |   1.9 GB | 00:09:08 |
+| recipe_ocean_scalar_fields      | default    | OK      | OK       |   1.9 GB | 00:09:08 |
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_sea_surface_salinity.html[_sea surface salinity evaluation_]
-| recipe_sea_surface_salinity     | default    | OK      |          | 110.5 GB | 00:06:20 |
+| recipe_sea_surface_salinity     | default    | OK      | OK       | 110.5 GB | 00:06:20 |
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_russell18jgr.html[_Southern Ocean Metrics_]
 | recipe_russell18jgr             | default    | OK      |          |  57.3 GB | 00:13:38 |
 | recipe_russell18jgr_NorESM1     | NorESM1    | OK      |          |  85.0 GB | 00:02:34 |
