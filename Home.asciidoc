@@ -111,7 +111,8 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 | recipe_seaice_drift             | default    | ERROR   |          |          |          | (7)
 7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_seaice_feedback.html[_seaice feedback_]
 | recipe_seaice_feedback          | default    | OK      | OK       |   4.1 GB | 00:18:37 |
-| recipe_seaice_feedback          | NorESM1-ME | OK      |          |   2.7 GB | 00:00:29 |
+| recipe_seaice_feedback          | NorESM1-ME | OK      | OK       |   2.7 GB | 00:00:29 |
+| recipe_seaice_feedback          | NorESM2    |         | ERROR    |          |          |
 |==========================================================================================
 
 .NOTES on errors:
