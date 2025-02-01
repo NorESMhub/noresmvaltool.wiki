@@ -27,7 +27,7 @@ ESMValTool provides https://docs.esmvaltool.org/en/latest/input.html#supported-d
 |=======================================================================================================
 
 
-== ESMValTool 2.10.0 tested recieps
+== ESMValTool tested recieps
 
 ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/index.html[standard recipes], which are described in the documentation. Output from standard recipes can be viewed in the https://esmvaltool.dkrz.de/shared/esmvaltool/stable_release/debug.html[debug page] that is provided with each new release of ESMValTool. Note that some recipes are marked as `failed`, usually due to missing updates or datasets having been removed. The listing below are recipes that have been tested on Nird, and in some cases modified for NorESM model output.
 
@@ -35,78 +35,78 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 . Table of tested ESMValTool recipes
 [options="header"]
 |==========================================================================================
-| *recipe (.yml file)*            | *dataset* | *status* | *memory* | *run time* | *notes*
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_examples.html[_example recipes_]
-| recipe_check_obs                | default    | ERROR   |          |          | (1)
-| recipe_concatenate_exps         | default    | OK      |   2.8 GB | 00:00:20 |
-| recipe_concatenate_exps         | NorESM1    | OK      |   1.7 GB | 00:00:06 |
-| recipe_correlation              | default    | OK      |   3.2 GB | 00:00:09 |
-| recipe_decadal                  | default    | ERROR   |          |          | (2)
-| recipe_extract_shape            | default    | OK      |   1.7 GB | 00:00:06 |
-| recipe_julia                    | default    | ERROR   |          |          | (3)
-| recipe_ncl                      | default    | OK      |   1.7 GB | 00:00:04 |
-| recipe_preprocessor_derive_test | default    | ERROR   |          |          | (4)
-| recipe_preprocessor_test        | default    | OK      |   8.3 GB | 00:00:46 |
-| recipe_python                   | default    | OK      |   2.8 GB | 00:00:11 |
-| recipe_r                        | default    | OK      |   1.6 GB | 00:00:02 |
-| recipe_variable_groups          | default    | ERROR   |          |          | (5)
-| recipe_variable_groups          | NorESM1    | OK      |   2.7 GB | 00:00:29 |
-6+^| *ATMOSPHERE*
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_consecdrydays.html[_consecutive dry days_]
-| recipe_consecdrydays            | NorESM1/2  | OK      |   3.0 GB | 00:00:22 |
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_modes_of_variability.html[_modes of variability_]
-| recipe_modes_of_variability     | default    | OK      |   3.7 GB | 00:00:30 |
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_quantilebias.html[_precipitation quantile bias_]
-| recipe_quantilebias             | default    | OK      |   1.9 GB | 00:00:07 |
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_validation.html[_zonal and meridional means_]
-| recipe_validation               | default    | OK      |   3.2 GB | 00:02:11 |
-| recipe_validation               | NorESM1    | OK      |   4.9 GB | 00:00:28 |
-| recipe_validation_CMIP6         | default    | OK      |   6.0 GB | 00:00:21 |
-| recipe_validation_CMIP6         | NorESM2    | OK      |   6.8 GB | 00:00:22 |
-6+^| *FUTURE PROJECTIONS*
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_ecs.html[_equilibrium climate sensitivity_]
-| recipe_ecs                      | default    | OK      |  35.9 GB | 00:18:40 |
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_tcr.html[_transient climate response_]
-| recipe_tcr                      | default    | OK      |  21.7 GB | 00:05:01 |
-6+^| *LAND*
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_runoff_et.html[_runoff, precipitation, evapotranspiration_]
-| recipe_runoff_et                | default    | OK      |   3.1 GB | 00:00:36 |
-6+^| *OCEAN*
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_arctic_ocean.html[_arctic ocean_]
-| recipe_arctic_ocean             | default    | OK      |  55.8 GB | 00:27:36 |
-| recipe_arctic_ocean             | NorESM1    | OK      |  56.0 GB | 00:22:48 |
-| recipe_arctic_ocean             | NorESM2    | OK      |  62.7 GB | 00:10:35 |
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_combined_indices.html[_combined ocean indices_]
-| recipe_combined_indices         | default    | OK      |   3.6 GB | 00:03:43 |
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_esacci_oc.html[_ocean chlorophyll_]
-| recipe_esacci_oc                | default    | OK      |   5.7 GB | 00:01:50 |
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_oceans.html[_ocean diagnostics_]
-| recipe_ocean_Landschuetzer2016  | default    | OK      |   6.5 GB | 00:00:14 |
-| recipe_ocean_Landschuetzer2016  | NorESM1-ME | OK      |   6.0 GB | 00:00:24 |
-| recipe_ocean_Landschuetzer2016  | NorESM2-MM | OK      |   5.9 GB | 00:00:31 |
-| recipe_ocean_amoc               | default    | OK      |   6.8 GB | 00:01:33 |
-| recipe_ocean_bgc                | default    | OK      |  17.8 GB | 00:00:51 |
-| recipe_ocean_bgc                | NorESM1-ME | OK      |  55.8 GB | 00:11:42 |
-| recipe_ocean_bgc                | NorESM2-LM | OK      |  54.9 GB | 02:26:00 |
-| recipe_ocean_example            | default    | OK      |  24.5 GB | 00:02:22 |
-| recipe_ocean_ice_extent         | default    | OK      |   5.7 GB | 00:00:31 |
-| recipe_ocean_multimap           | default    | OK      |   3.3 GB | 00:04:12 |
-| recipe_ocean_quadmap            | default    | OK      |   1.6 GB | 00:00:08 |
-| recipe_ocean_scalar_fields      | default    | OK      |   1.9 GB | 00:09:08 |
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_sea_surface_salinity.html[_sea surface salinity evaluation_]
-| recipe_sea_surface_salinity     | default    | OK      | 110.5 GB | 00:06:20 |
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_russell18jgr.html[_Southern Ocean Metrics_]
-| recipe_russell18jgr             | default    | OK      |  57.3 GB | 00:13:38 |
-| recipe_russell18jgr_NorESM1     | NorESM1    | OK      |  85.0 GB | 00:02:34 |
-| reciep_russell18jgr_NorESM2     | NorESM2    | PARTIAL |          |          | (6)
-6+^| *SEA ICE*
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_seaice.html[_sea ice_]
-| recipe_seaice                   | default    | OK      |  16.4 GB | 00:03:01 |
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_seaice_drift.html[_seaice drift_]
-| recipe_seaice_drift             | default    | ERROR   |          |          | (7)
-6+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_seaice_feedback.html[_seaice feedback_]
-| recipe_seaice_feedback          | default    | OK      |   4.1 GB | 00:18:37 |
-| recipe_seaice_feedback          | NorESM1-ME | OK      |   2.7 GB | 00:00:29 |
+| *recipe (.yml file)*            | *dataset* | *2.10.0* | *2.11.0* | *memory* | *run time* | *notes*
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_examples.html[_example recipes_]
+| recipe_check_obs                | default    | ERROR   |          |          |          | (1)
+| recipe_concatenate_exps         | default    | OK      |          |   2.8 GB | 00:00:20 |
+| recipe_concatenate_exps         | NorESM1    | OK      |          |   1.7 GB | 00:00:06 |
+| recipe_correlation              | default    | OK      |          |   3.2 GB | 00:00:09 |
+| recipe_decadal                  | default    | ERROR   |          |          |          | (2)
+| recipe_extract_shape            | default    | OK      |          |   1.7 GB | 00:00:06 |
+| recipe_julia                    | default    | ERROR   |          |          |          | (3)
+| recipe_ncl                      | default    | OK      |          |   1.7 GB | 00:00:04 |
+| recipe_preprocessor_derive_test | default    | ERROR   |          |          |          | (4)
+| recipe_preprocessor_test        | default    | OK      |          |   8.3 GB | 00:00:46 |
+| recipe_python                   | default    | OK      |          |   2.8 GB | 00:00:11 |
+| recipe_r                        | default    | OK      |          |   1.6 GB | 00:00:02 |
+| recipe_variable_groups          | default    | ERROR   |          |          |          | (5)
+| recipe_variable_groups          | NorESM1    | OK      |          |   2.7 GB | 00:00:29 |
+7+^| *ATMOSPHERE*
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_consecdrydays.html[_consecutive dry days_]
+| recipe_consecdrydays            | NorESM1/2  | OK      |          |   3.0 GB | 00:00:22 |
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_modes_of_variability.html[_modes of variability_]
+| recipe_modes_of_variability     | default    | OK      |          |   3.7 GB | 00:00:30 |
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_quantilebias.html[_precipitation quantile bias_]
+| recipe_quantilebias             | default    | OK      |          |   1.9 GB | 00:00:07 |
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_validation.html[_zonal and meridional means_]
+| recipe_validation               | default    | OK      |          |   3.2 GB | 00:02:11 |
+| recipe_validation               | NorESM1    | OK      |          |   4.9 GB | 00:00:28 |
+| recipe_validation_CMIP6         | default    | OK      |          |   6.0 GB | 00:00:21 |
+| recipe_validation_CMIP6         | NorESM2    | OK      |          |   6.8 GB | 00:00:22 |
+7+^| *FUTURE PROJECTIONS*
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_ecs.html[_equilibrium climate sensitivity_]
+| recipe_ecs                      | default    | OK      |          |  35.9 GB | 00:18:40 |
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_tcr.html[_transient climate response_]
+| recipe_tcr                      | default    | OK      |          |  21.7 GB | 00:05:01 |
+7+^| *LAND*
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_runoff_et.html[_runoff, precipitation, evapotranspiration_]
+| recipe_runoff_et                | default    | OK      |          |   3.1 GB | 00:00:36 |
+7+^| *OCEAN*
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_arctic_ocean.html[_arctic ocean_]
+| recipe_arctic_ocean             | default    | OK      |          |  55.8 GB | 00:27:36 |
+| recipe_arctic_ocean             | NorESM1    | OK      |          |  56.0 GB | 00:22:48 |
+| recipe_arctic_ocean             | NorESM2    | OK      |          |  62.7 GB | 00:10:35 |
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_combined_indices.html[_combined ocean indices_]
+| recipe_combined_indices         | default    | OK      |          |   3.6 GB | 00:03:43 |
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_esacci_oc.html[_ocean chlorophyll_]
+| recipe_esacci_oc                | default    | OK      |          |   5.7 GB | 00:01:50 |
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_oceans.html[_ocean diagnostics_]
+| recipe_ocean_Landschuetzer2016  | default    | OK      |          |   6.5 GB | 00:00:14 |
+| recipe_ocean_Landschuetzer2016  | NorESM1-ME | OK      |          |   6.0 GB | 00:00:24 |
+| recipe_ocean_Landschuetzer2016  | NorESM2-MM | OK      |          |   5.9 GB | 00:00:31 |
+| recipe_ocean_amoc               | default    | OK      |          |   6.8 GB | 00:01:33 |
+| recipe_ocean_bgc                | default    | OK      |          |  17.8 GB | 00:00:51 |
+| recipe_ocean_bgc                | NorESM1-ME | OK      |          |  55.8 GB | 00:11:42 |
+| recipe_ocean_bgc                | NorESM2-LM | OK      |          |  54.9 GB | 02:26:00 |
+| recipe_ocean_example            | default    | OK      |          |  24.5 GB | 00:02:22 |
+| recipe_ocean_ice_extent         | default    | OK      |          |   5.7 GB | 00:00:31 |
+| recipe_ocean_multimap           | default    | OK      |          |   3.3 GB | 00:04:12 |
+| recipe_ocean_quadmap            | default    | OK      |          |   1.6 GB | 00:00:08 |
+| recipe_ocean_scalar_fields      | default    | OK      |          |   1.9 GB | 00:09:08 |
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_sea_surface_salinity.html[_sea surface salinity evaluation_]
+| recipe_sea_surface_salinity     | default    | OK      |          | 110.5 GB | 00:06:20 |
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_russell18jgr.html[_Southern Ocean Metrics_]
+| recipe_russell18jgr             | default    | OK      |          |  57.3 GB | 00:13:38 |
+| recipe_russell18jgr_NorESM1     | NorESM1    | OK      |          |  85.0 GB | 00:02:34 |
+| reciep_russell18jgr_NorESM2     | NorESM2    | PARTIAL |          |          |          | (6)
+7+^| *SEA ICE*
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_seaice.html[_sea ice_]
+| recipe_seaice                   | default    | OK      |          |  16.4 GB | 00:03:01 |
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_seaice_drift.html[_seaice drift_]
+| recipe_seaice_drift             | default    | ERROR   |          |          |          | (7)
+7+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_seaice_feedback.html[_seaice feedback_]
+| recipe_seaice_feedback          | default    | OK      |          |   4.1 GB | 00:18:37 |
+| recipe_seaice_feedback          | NorESM1-ME | OK      |          |   2.7 GB | 00:00:29 |
 |==========================================================================================
 
 .NOTES on errors:
