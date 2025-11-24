@@ -45,7 +45,7 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 | recipe_extract_shape            | default    | OK      | OK       | OK       |   1.7 GB | 00:00:06 | (3)
 | recipe_julia                    | default    | ERROR   |          |          |          |          | (4)
 | recipe_ncl                      | default    | OK      | OK       | OK       |   1.7 GB | 00:00:04 |
-| recipe_preprocessor_derive_test | default    | ERROR   |          | OK       |          |          |
+| recipe_preprocessor_derive_test | default    | ERROR   |          | OK       |   8.7 GB | 00:10:49 |
 | recipe_preprocessor_test        | default    | OK      | OK       | OK       |   8.3 GB | 00:00:46 |
 | recipe_python                   | default    | OK      | OK       | OK       |   2.8 GB | 00:00:11 |
 | recipe_r                        | default    | OK      | OK       | OK       |   1.6 GB | 00:00:02 |
