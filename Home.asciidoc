@@ -45,17 +45,17 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 | recipe_extract_shape            | default    | OK      | OK       | OK       |   1.7 GB | 00:00:06 | (3)
 | recipe_julia                    | default    | ERROR   |          |          |          |          | (4)
 | recipe_ncl                      | default    | OK      | OK       |          |   1.7 GB | 00:00:04 |
-| recipe_preprocessor_derive_test | default    | ERROR   |          |          |          |          | (5)
+| recipe_preprocessor_derive_test | default    | ERROR   |          | OK       |          |          |
 | recipe_preprocessor_test        | default    | OK      | OK       | OK       |   8.3 GB | 00:00:46 |
 | recipe_python                   | default    | OK      | OK       | OK       |   2.8 GB | 00:00:11 |
 | recipe_r                        | default    | OK      | OK       | OK       |   1.6 GB | 00:00:02 |
-| recipe_variable_groups          | default    | ERROR   | ERROR    |          |          |          | (6)
+| recipe_variable_groups          | default    | ERROR   | ERROR    |          |          |          | (5)
 | recipe_variable_groups          | NorESM1    | OK      | OK       |          |   2.7 GB | 00:00:29 |
 8+^| *ATMOSPHERE*
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_consecdrydays.html[_consecutive dry days_]
 | recipe_consecdrydays            | NorESM1/2  | OK      | OK       |          |   3.0 GB | 00:00:22 |
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_modes_of_variability.html[_modes of variability_]
-| recipe_modes_of_variability     | default    | OK      | ERROR    |          |   3.7 GB | 00:00:30 | (9)
+| recipe_modes_of_variability     | default    | OK      | ERROR    |          |   3.7 GB | 00:00:30 | (8)
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_quantilebias.html[_precipitation quantile bias_]
 | recipe_quantilebias             | default    | OK      | OK       |          |   1.9 GB | 00:00:07 |
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_validation.html[_zonal and meridional means_]
@@ -85,8 +85,8 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 | recipe_arctic_ocean             | NorESM1    | OK      | OK       |          |  56.0 GB | 00:22:48 |
 | recipe_arctic_ocean             | NorESM2    | OK      | OK       |          |  62.7 GB | 00:10:35 |
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_combined_indices.html[_combined ocean indices_]
-| recipe_combined_indices         | default    | OK      | ERROR    |          |   3.6 GB | 00:03:43 | (9)
-| recipe_combined_indices         | NorESM     |         | ERROR    |          |          |          | (9)
+| recipe_combined_indices         | default    | OK      | ERROR    |          |   3.6 GB | 00:03:43 | (8)
+| recipe_combined_indices         | NorESM     |         | ERROR    |          |          |          | (8)
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_esacci_oc.html[_ocean chlorophyll_]
 | recipe_esacci_oc                | default    | OK      | OK       | OK       |   5.7 GB | 00:01:50 |
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_oceans.html[_ocean diagnostics_]
@@ -110,13 +110,13 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_russell18jgr.html[_Southern Ocean Metrics_]
 | recipe_russell18jgr             | default    | OK      | OK       |          |  57.3 GB | 00:13:38 |
 | recipe_russell18jgr_NorESM1     | NorESM1    | OK      | OK       |          |  85.0 GB | 00:02:34 |
-| reciep_russell18jgr_NorESM2     | NorESM2    | PARTIAL |          |          |          |          | (7)
+| reciep_russell18jgr_NorESM2     | NorESM2    | PARTIAL |          |          |          |          | (6)
 8+^| *SEA ICE*
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_seaice.html[_sea ice_]
 | recipe_seaice                   | default    | OK      | OK       | OK       |  16.4 GB | 00:03:01 |
 | recipe_seaice                   | NorESM1    |         | OK       |          |   4.6 GB | 00:00:31 |
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_seaice_drift.html[_seaice drift_]
-| recipe_seaice_drift             | default    | ERROR   |          | OK       |          |          | (8)
+| recipe_seaice_drift             | default    | ERROR   |          | OK       |          |          | (7)
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_seaice_feedback.html[_seaice feedback_]
 | recipe_seaice_feedback          | default    | OK      | OK       | OK       |   4.1 GB | 00:18:37 |
 | recipe_seaice_feedback          | NorESM1-ME | OK      | OK       |          |   2.7 GB | 00:00:29 |
@@ -130,9 +130,8 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 (2) recipe_decadal                  :
 (3) recipe_extract_shape            : Modify path for auxiliary data
 (4) recipe_julia                    : Broken in ESMValTool 2.10.0
-(5) recipe_preprocessor_derive_test :
-(6) recipe_variable_groups          :
-(7) recipe_russell18jgr_NorESM2     : Missing data for Figure_4, Figure_5*, Figure_8 and Figure_9*
-(8) recipe_seaice_drift             : Broken in ESMValTool 2.10.0
-(9) recipe_modes_of_variability     : Broken in ESMValTool 2.11.0  : missing R required package [maps]
+(5) recipe_variable_groups          :
+(6) recipe_russell18jgr_NorESM2     : Missing data for Figure_4, Figure_5*, Figure_8 and Figure_9*
+(7) recipe_seaice_drift             : Broken in ESMValTool 2.10.0
+(8) recipe_modes_of_variability     : Broken in ESMValTool 2.11.0  : missing R required package [maps]
 ....
