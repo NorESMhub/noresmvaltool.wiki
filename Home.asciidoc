@@ -55,7 +55,7 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_consecdrydays.html[_consecutive dry days_]
 | recipe_consecdrydays            | NorESM1/2  | OK      | OK       |          |   3.0 GB | 00:00:22 |
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_modes_of_variability.html[_modes of variability_]
-| recipe_modes_of_variability     | default    | OK      | ERROR    | OK       |   3.7 GB | 00:00:30 | (8)
+| recipe_modes_of_variability     | default    | OK      | ERROR    | OK       |   3.7 GB | 00:00:30 |
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_quantilebias.html[_precipitation quantile bias_]
 | recipe_quantilebias             | default    | OK      | OK       |          |   1.9 GB | 00:00:07 |
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_validation.html[_zonal and meridional means_]
@@ -86,7 +86,7 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 | recipe_arctic_ocean             | NorESM2    | OK      | OK       |          |  62.7 GB | 00:10:35 |
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_combined_indices.html[_combined ocean indices_]
 | recipe_combined_indices         | default    | OK      | ERROR    | OK       |   3.6 GB | 00:03:43 |
-| recipe_combined_indices         | NorESM     |         | ERROR    |          |          |          | (8)
+| recipe_combined_indices         | NorESM     |         | ERROR    | OK       |   4.9 GB | 00:00:52 |
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_esacci_oc.html[_ocean chlorophyll_]
 | recipe_esacci_oc                | default    | OK      | OK       | OK       |   5.7 GB | 00:01:50 |
 8+^| https://docs.esmvaltool.org/en/latest/recipes/recipe_oceans.html[_ocean diagnostics_]
@@ -133,5 +133,4 @@ ESMValTool comes with a list of https://docs.esmvaltool.org/en/latest/recipes/in
 (5) recipe_variable_groups          :
 (6) recipe_russell18jgr_NorESM2     : Missing data for Figure_4, Figure_5*, Figure_8 and Figure_9*
 (7) recipe_seaice_drift             : Broken in ESMValTool 2.10.0
-(8) recipe_modes_of_variability     : Broken in ESMValTool 2.11.0  : missing R required package [maps]
 ....
